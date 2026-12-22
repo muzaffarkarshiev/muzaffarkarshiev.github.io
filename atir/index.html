@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parfyum savdosi darsligi</title>
+<meta name="claude:search" content="A three-language guide (Uzbek, Russian, Turkish) to starting an online perfume shop on Instagram and Telegram. It opens with a 3D perfume bottle that turns, sprays and changes scent, then gives steps, a profit calculator, video scripts, reply templates, a 30-day checklist to tick and a photo of the site's founder. Every lesson opens with its own animated 3D scene. Also a course, tutorial or landing page.">
+<meta property="og:title" content="Parfyum onlayn savdosi: 0 dan boshlash">
+<meta property="og:description" content="Instagram va Telegram uchun 30 kunlik amaliy mashq. UZ, RU, TR">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#230816);--ink:light-dark(#3a0d22,#fbe9ee);--soft:light-dark(#fdeef1,#35101f);--line:light-dark(#ecc9d2,#5a2338);--red:light-dark(#c62a17,#ff8b76);--hero:#f6b9c5;--juice:#e8506f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3{font-family:Unbounded,Onest,system-ui,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,52px);font-weight:700}h2{font-size:clamp(25px,3.4vw,38px);font-weight:700}h3{font-size:19px;font-weight:500;line-height:1.25;margin:34px 0 12px}
+p{margin:0 0 14px;max-width:68ch}a{color:var(--red)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding-block:clamp(40px,6vw,84px);padding-inline:max(5vw,18px)}.in{max-width:1180px;margin:auto}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+#hero{background:var(--hero);color:#3a0d22;transition:background .7s;overflow:hidden}
+#hero .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(5vw,18px);max-width:1320px;margin:auto}
+#hero .top b{font:700 17px Unbounded,sans-serif}
+#lang{display:flex;gap:4px;background:#3a0d22;border-radius:26px;padding:4px}
+#lang button{border:0;background:none;color:#fff;border-radius:22px;padding:0 14px;font-weight:600}
+#lang button[aria-pressed=true]{background:#fff;color:#3a0d22}
+#hero .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;max-width:1320px;margin:auto;padding:0 max(5vw,18px) 34px;gap:12px}
+#hero p{font-size:18px;margin:20px 0 24px;max-width:46ch}
+#stage{position:relative;height:min(72vh,640px);touch-action:pan-y;cursor:grab}
+#stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important}#stage svg{position:absolute;inset:8% 0;width:100%;height:84%}
+.go{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:26px;background:#3a0d22;color:#fff;text-decoration:none;font-weight:600}
+#scent{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#scent button{border:2px solid #3a0d22;background:none;border-radius:24px;padding:0 16px;font-weight:600}
+#scent button[aria-pressed=true]{background:#fff}#spray{background:#c62a17!important;border-color:#c62a17!important;color:#fff}
+#hint{font-size:14px;margin:12px 0 0!important}
+@media(max-width:760px){#hero .g{grid-template-columns:minmax(0,1fr)}#stage{height:46vh;min-height:320px}#hero p{margin:14px 0 18px;font-size:17px}}
+#nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:6px max(5vw,18px);scrollbar-width:none}
+#nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:11px 12px;border-radius:20px}#nav a:hover{background:var(--soft)}
+</style>
+<header id="hero">
+  <div class="top"><b id="brand">Hid ustasi</b><div id="lang" role="group" aria-label="Til / Язык / Dil"><button data-l="uz">UZ</button><button data-l="ru">RU</button><button data-l="tr">TR</button></div></div>
+  <div class="g">
+    <div>
+      <h1 id="h1">Parfyum onlayn savdosi: 0 dan boshlash</h1>
+      <p id="sub">30 kunda sahifa oching, 20 ta video joylang va birinchi 10 ta buyurtmani oling. Instagram yangi odam olib keladi, Telegram uni doimiy xaridorga aylantiradi.</p>
+      <a class="go" href="#s1" id="go">Darsni boshlash</a>
+      <div id="scent" role="group"></div>
+      <p id="hint"></p>
+    </div>
+    <div id="stage" aria-hidden="true">
+      <svg viewBox="0 0 200 300" id="flat"><rect x="78" y="18" width="44" height="52" rx="8" fill="#3a0d22"/><rect x="86" y="70" width="28" height="18" fill="#d9a441"/><rect x="30" y="86" width="140" height="180" rx="22" fill="#fff" opacity=".6"/><path d="M42 130h116v106a18 18 0 0 1-18 18H60a18 18 0 0 1-18-18z" fill="var(--juice)"/><rect x="66" y="160" width="68" height="56" rx="4" fill="#fff"/></svg>
+    </div>
+  </div>
+</header>
+<nav id="nav"></nav>
+<style>
+main section:nth-of-type(even){background:var(--soft)}
+main h2+p{font-size:19px;margin:16px 0 24px}
+.fig{height:clamp(250px,36vw,430px);border-radius:28px;background:var(--hero) center/cover no-repeat;transition:background-color .7s;margin:0 0 30px;overflow:hidden}.fig canvas{display:block;width:100%!important;height:100%!important}
+ol,ul{margin:0 0 18px;padding-left:24px;max-width:72ch}li{margin:9px 0;padding-left:4px}li::marker{color:var(--red);font-weight:600}
+table{border-collapse:collapse;width:100%;margin:8px 0 24px;font-size:16px}th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--line)}th{font-weight:600;border-bottom:2px solid var(--ink)}td:first-child{font-weight:600}
+@media(max-width:640px){thead{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}td{display:block;border:0;padding:3px 0}td:first-child{font-size:17px}td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--red)}}
+.q{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:0 0 20px;max-width:620px}.q pre{white-space:pre-wrap;font:inherit;margin:6px 0 12px}
+.q button{border:0;background:var(--ink);color:var(--bg);border-radius:22px;padding:0 18px;font-weight:600}
+.task{background:#3a0d22;color:#fff;border-radius:18px;padding:18px 20px;margin:26px 0 0;max-width:none}
+.ph{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:26px;margin:14px 0 34px;perspective:1100px}
+.ph article{background:#3a0d22;border-radius:30px;padding:9px;transform:rotateY(-9deg) rotateX(3deg);transition:transform .45s;box-shadow:16px 20px 0 -4px var(--line)}.ph article:nth-child(even){transform:rotateY(9deg) rotateX(3deg)}.ph article:hover{transform:none}
+.ph div{border-radius:22px;padding:20px 18px;min-height:300px;color:#3a0d22;display:flex;flex-direction:column;gap:12px}.ph h4{font:500 21px/1.2 Unbounded,sans-serif;margin:0}.ph p{margin:0}.ph p:last-child{margin-top:auto;background:#fff;border-radius:16px;padding:10px 14px;font-weight:600}
+@media(max-width:640px){.ph article,.ph article:nth-child(even){transform:none}.ph div{min-height:0}}
+#calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:14px;margin:8px 0 14px}#calc label{font-size:15px;font-weight:600}#calc input{display:block;width:100%;height:48px;margin-top:5px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:0 12px;font-size:17px}
+#out{font:700 clamp(26px,5vw,44px)/1.15 Unbounded,sans-serif;margin:18px 0 6px;color:var(--red)}
+.wk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:8px 36px}.wk ul{list-style:none;padding:0}.wk li{margin:0;padding:0}.wk label{display:flex;gap:12px;padding:10px 0;cursor:pointer}.wk input{flex:none;width:24px;height:24px;margin:0;accent-color:#c62a17}.wk input:checked+span{text-decoration:line-through;opacity:.65}
+#bar{height:14px;border-radius:8px;background:var(--line);overflow:hidden;margin:4px 0 8px}#bar i{display:block;height:100%;width:0;background:#c62a17;transition:width .4s}
+footer{background:#3a0d22;color:#fff}footer p{margin:0}
+</style>
+<main id="main"></main>
+<style>
+#who{background:#f6b9c5;color:#3a0d22}#who .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+#who img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 45%;border-radius:28px;box-shadow:16px 18px 0 #3a0d22}#who p{font-size:19px;margin:10px 0 0}
+@media(max-width:700px){#who .in{grid-template-columns:minmax(0,1fr)}#who img{width:calc(100% - 16px);max-width:320px}}
+</style>
+<section class="band" id="who"><div class="in"><img id="face" src="muzaffar.jpg" width="900" height="1200" loading="lazy" alt="Muzaffar"><div><h2 id="name">Muzaffar</h2><p id="role">Sayt asoschisi</p></div></div></section>
+<footer class="band"><div class="in"><p id="foot"></p></div></footer>
+<script>
+{
+const HT='https://later.com/blog/hashtags-instagram/',SI='https://stackinfluence.com/blog/the-influencers-guide-to-hashtags-for-instagram-reels',SP='https://www.spot.uz/oz/2025/12/30/1st-january-changes/';
+// Blocks: p text, h heading, ol/ul lists, t table [head,...rows], q copyable sample, ph video cards, calc, k task, wk checklist
+const T={
+uz:{brand:'Hid ustasi',title:'Parfyum savdosi darsligi',h1:'Parfyum onlayn savdosi: 0 dan boshlash',sub:'30 kunda sahifa oching, 20 ta video joylang va birinchi 10 ta buyurtmani oling. Instagram yangi odam olib keladi, Telegram uni doimiy xaridorga aylantiradi.',go:'Darsni boshlash',sc:['Sitrus','Gul','Yog‘och'],spray:'Purkash',hint:'Flakonni barmoq bilan aylantiring.',copy:'Nusxa olish',ok:'Nusxalandi',no:'Matnni belgilab nusxalang',task:'Topshiriq:',done:'bajarildi',
+c:['Sotuv narxi','Tovar','Idish va qadoq','Yetkazish','Reklama','Soliq, %'],co:'Bitta buyurtmadan foyda',cs:'so‘m',cn:'Raqamlar namuna. O‘zingiznikini yozing.',foot:'2026-yil dekabrda tayyorlangan. Narxlar namuna, qonun qoidalarini xaridan oldin rasmiy idoradan tekshiring.',
+s:[
+['Tovar va narx','Nima sotish va qancha foyda qolishi','10–15 ta hid bilan boshlang. Ko‘p tur pulni qotiradi va mijozni adashtiradi.',
+ ['t',['Mahsulot','Nega kerak','Boshlang‘ich miqdor'],['Quyma atir, 5 va 10 ml','Arzon, birinchi xarid uchun qulay','10 xil hid'],['To‘liq flakon','Asosiy foyda','3–5 xil, 1–2 donadan yoki buyurtmaga'],['Sinov to‘plami, 5 ta × 2 ml','Hidni onlayn sezib bo‘lmaydi, to‘plam shuni yechadi','10 to‘plam'],['Sovg‘a qadog‘i','O‘rtacha chekni oshiradi','20 dona']],
+ ['h','Foyda hisoblagich'],['calc'],['p','Yetkazib beruvchidan xarid cheki va partiya raqamini so‘rang. Avval bitta flakon olib, hidi va turg‘unligini o‘zingiz tekshiring.'],
+ ['k','10 ta hidni yozing. Har biriga tannarx, sotuv narxi va foydani hisoblang.']],
+['Instagram','Instagram sahifani ochish','Mijoz 5 soniyada uch narsani tushunsin: nima sotasiz, qayerga yetkazasiz, qanday buyurtma beriladi.',
+ ['ol','**Yangi akkaunt oching.** Ish uchun alohida telefon raqami va email ishlating.','**Nom tanlang.** Qisqa va oson bo‘lsin: safo.parfum, hid.uz kabi. Dior, Chanel kabi brend nomini qo‘shmang.','**Professional akkauntga o‘ting.** “Biznes” turini tanlang, shunda statistika va reklama ochiladi.','**Ism maydoniga qidiruv so‘zini yozing:** “Safo | Atirlar Toshkent”.','**Ikki bosqichli himoyani yoqing.**'],
+ ['q','Bio namunasi','Kundalik va sovg‘abop atirlar\n5 ml dan boshlab, sinov to‘plami bor\nToshkent: 1 kun, viloyat: 2–4 kun\nBuyurtma va narxlar: Telegram havolasi pastda'],
+ ['p','**Highlights bo‘limlari:** Narxlar, Yetkazish, Fikrlar, Quyma atir nima, Savollar.'],['h','Reklamadan oldin joylanadigan 9 ta post'],
+ ['ol','Biz kimmiz va qanday ishlaymiz (video)','Eng ko‘p so‘raladigan hid (video)','Hid tanlash bo‘yicha qo‘llanma (karusel)','Quyma atir nima (video)','3 ta ayollar atiri (karusel)','3 ta erkaklar atiri (karusel)','Buyurtmani qadoqlash (video)','Asl atirni qanday tekshiramiz (video)','Narx, to‘lov va yetkazish (karusel)'],
+ ['k','Sahifani oching, bioni yozing va 9 ta post mavzusini tasdiqlang.']],
+['Telegram','Telegram kanal va buyurtma','Instagramda sizni topishadi, Telegramda narxni ko‘rib buyurtma berishadi. Ochiq kanal va buyurtma uchun alohida profil kerak.',
+ ['q','Qadab qo‘yiladigan post','Assalomu alaykum! Bu yerda barcha atirlar va narxlar.\nBuyurtma: @sizning_profilingiz\nTo‘lov: karta yoki naqd\nYetkazish: Toshkent 1 kun, viloyat 2–4 kun\nQidirish: #ayollar #erkaklar #sinov #sovga'],
+ ['q','Mahsulot posti','Hid nomi, 10 ml\nHidi: vanil, amber, jasmin\nKimga: kechki tadbir, sovuq havo\nTurg‘unligi: terida taxminan 6 soat (o‘zimiz sinadik)\nNarxi: 150 000 so‘m\nBuyurtma: @sizning_profilingiz'],
+ ['h','Buyurtma tartibi'],['ol','Mijoz yozadi, siz 15 daqiqa ichida javob berasiz.','Hid, hajm va manzilni aniqlaysiz.','Yetkazish bilan jami summani yozasiz.','To‘lovni bank ilovasida tekshirasiz. Skrinshot soxta bo‘lishi mumkin.','Qadoq videosi va kuzatuv raqamini yuborasiz.','3 kundan keyin fikrini so‘raysiz.'],
+ ['p','Har buyurtmani jadvalga yozing: sana, ism, telefon, hid, summa, holat, qayerdan kelgan. Oxirgi ustun qaysi video sotayotganini ko‘rsatadi.'],
+ ['k','10 ta mahsulotni shu shaklda joylang va do‘stingiz bilan sinov buyurtmasini o‘tkazing.']],
+['Video','Parfyum videolarini olish','Hidni ekranda berib bo‘lmaydi. Uni ko‘rsating: vanil, gul, yomg‘ir, kechki shahar, odam yuzidagi ta’sir.',
+ ['ul','**Joy:** deraza yonidagi stol va bir rangli fon.','**Yorug‘lik:** deraza flakonning yonida yoki sal orqasida. Qarshi tomonga oq qog‘oz qo‘ying.','**Aks:** shishada ko‘rinsangiz, telefonni yon tomonga suring va qora kiyim kiying.','**Tozalik:** flakonni mikrofibra bilan arting, barmoq izi darhol bilinadi.','**Sozlama:** 9:16, 1080p, 30 kadr/s. Purkash uchun 60 yoki 120 kadr/s.','**Purkash:** yorug‘lik orqadan, fon to‘q. Olov yonida purkamang, atir yonuvchan.'],
+ ['h','Har hid uchun 6 ta kadr'],['ol','Flakon to‘liq, kamera sekin yaqinlashadi','Qopqoq ochilishi, ovozi bilan','Purkash, sekinlashtirilgan','Bilakka sepish','Hid tarkibi flakon yonida: vanil, limon, gul','Qo‘lda ushlash yoki qadoqqa solish'],
+ ['p','Har kadrni 5 soniyadan, 2 martadan oling. Bir kunda 5 ta hid olsangiz, bir haftalik material yig‘iladi.'],['h','6 ta tayyor ssenariy'],
+ ['ph',['“Atiringiz bir soatda uchib ketyaptimi?”','Bilakni ishqalash xato. Namlangan teriga seping.','Saqlab qo‘ying'],['“Ofisga 3 ta yengil hid”','Har hidga 5 soniya: flakon, tarkib, kimga.','Qaysi biri sizniki?'],['“Bugun Samarqandga ketayotgan buyurtma”','Quyish, yorliq, quti, lenta. Tabiiy ovoz.','Buyurtma: Telegramda'],['“Partiya raqamini qanday tekshiramiz”','Quti, flakon ostidagi raqam, solishtirish.','Xarid oldidan so‘rang'],['“Akam bu hidni birinchi marta sezyapti”','Hidlash, yuz ifodasi, haqiqiy fikr.','Sinov to‘plami bor'],['“Onangizga atir tanlay olmayapsizmi?”','Yoshi, fasl, yoqtirgan guli.','Yozing, tanlab beramiz']],
+ ['h','Namuna: 20 soniyalik video'],['t',['Soniya','Tasvir','Ovoz'],['0–3','Uchta flakon, qo‘l bittasini oladi','“Ofisga 3 ta yengil hid”'],['3–8','1-flakon, yonida limon','“Birinchisi: toza, sitrusli”'],['8–13','2-flakon, yonida oq gul','“Ikkinchisi: yumshoq, gulli”'],['13–17','3-flakon, yonida yog‘och','“Uchinchisi: jiddiy, yog‘ochli”'],['17–20','Uchalasi birga','“Qaysi biri sizniki? Yozing”']],
+ ['p','Montajda har 2–3 soniyada kadrni almashtiring, subtitr qo‘shing, qopqoq va purkash ovozini saqlang. Birinchi kadrga logotip qo‘ymang.'],['k','Bitta hidni 6 ta kadrda oling va 20 soniyalik video yig‘ing.']],
+['Kontent','Haftalik kontent reja','Haftasiga 5 ta video va kuniga 3–5 ta storis yetadi. 5 videodan 3 tasi foydali, 1 tasi ishonch, 1 tasi sotuv haqida bo‘lsin.',
+ ['t',['Kun','Instagram','Storis','Telegram'],['Dushanba','Maslahat: atirni to‘g‘ri sepish','So‘rovnoma','Hafta hidi'],['Seshanba','Tanlov: 3 ta hid','Savol-javob','3 ta hid narxi'],['Chorshanba','Qadoqlash','Bugungi buyurtmalar','Mijoz fikri'],['Payshanba','Karusel: fasl hidlari','Karusel havolasi','Hid tarkibi'],['Juma','Reaksiya yoki fikr','Fikr, ruxsat bilan','Dam olish kuni taklifi'],['Shanba','Sotuv: yangi hid','Qolgan soni','Buyurtma posti'],['Yakshanba','Yangi videolarni olish','Sahna ortidan','Dam']],
+ ['ul','**Post matni:** birinchi qatorda qidiruv so‘zi (“erkaklar atiri”), keyin 1–2 foydali gap va bitta chaqiriq.',`**Heshteg:** ko‘pi bilan 5 ta. Instagram bu chegarani [2025-yil dekabrda kiritgan](${HT}).`,'**Vaqt:** 19:00–21:00 dan boshlang, 2 haftadan keyin statistikaga qarab o‘zgartiring.','**Har kuni 30 daqiqa:** xabarlarga javob bering va 10 ta mahalliy sahifada mazmunli izoh yozing. Obunachi sotib olmang.'],
+ ['k','Jadvalni o‘z hidlaringiz bilan to‘ldiring va 5 ta videoni bir kunda oling.']],
+['Mijoz','Mijoz bilan yozishish','Narxni yashirmang. Quyidagilarni Telegramda tezkor javob qilib saqlang.',
+ ['t',['Mijoz','Javobingiz'],['“Narxi qancha?”','“5 ml 80 000, 10 ml 150 000 so‘m. O‘zingizgami yoki sovg‘agami?”'],['“Qaysi birini olay?”','“Shirin hidmi yoki yengil? Kunduziga yoki kechqurunga? Aytsangiz, 2 tasini tanlayman.”'],['“Qimmat ekan”','“5 ml dan boshlasangiz bo‘ladi, 80 000 so‘m. Yoqsa, keyin kattasini olasiz.”'],['“Originalmi?”','“Ha, mana quti va partiya raqami videosi.” O‘xshash hid bo‘lsa: “Bu boshqa brend, hidi o‘xshash.”'],['“Yoqmasa-chi?”','“Avval sinov to‘plamini oling. Qaytarish shartlarini ham yuboraman.”'],['“O‘ylab ko‘raman”','“Albatta. Ertaga yozsam maylimi?” Bir marta eslating, ko‘p emas.']],
+ ['p','Terisi sezgir yoki allergiyasi bor mijozga avval bilakda ozgina sinashni ayting.'],['k','Do‘stingiz mijoz bo‘lib 6 ta savolni bersin, siz 2 daqiqada javob bering.']],
+['Reklama','Reklama va raqamlar','Reklamani 9 ta post va kamida bitta pulli buyurtmadan keyin yoqing. U yaxshi videoni kuchaytiradi, yomonini qutqarmaydi.',
+ ['ol','Eng ko‘p saqlangan yoki ulashilgan videoni tanlang.','Maqsad: “Xabarlar”, “Ko‘rishlar” emas.','Hudud: faqat yetkaza oladigan shahar. Yosh: 18 dan yuqori.','Kichik summa bilan 4–5 kun sinang, sozlamani o‘zgartirmang.','Reklama pulini buyurtmalar soniga bo‘ling. Natija bitta buyurtma foydasidan katta bo‘lsa, to‘xtating.'],
+ ['p',`Marketing tahlillari [tomosha vaqti va xabarda ulashishni](${SI}) eng muhim belgi deb ko‘rsatadi. Har yakshanba tekshiring:`],
+ ['t',['Past bo‘lsa','Nimani o‘zgartirasiz'],['Birinchi 3 soniya','Ilgak va birinchi kadr'],['Tomosha vaqti','Videoni qisqartiring'],['Saqlash va ulashish','Ko‘proq maslahat va tanlov'],['Profilga kirish','Yakundagi chaqiriq'],['Telegramga o‘tish','Bio va havola'],['Buyurtma','Javob tezligi, narx, ishonch']],
+ ['k','30-kuni eng yaxshi 3 ta videoni yangi ilgak bilan qayta oling.']],
+['Qonun','Qonun va ishonch','Bu bo‘lim O‘zbekiston uchun. Boshqa davlatda sotsangiz, u yerning qoidalarini tekshiring. Bu yuridik maslahat emas.',
+ ['ul',`**Ro‘yxatdan o‘tish.** Spot nashriga ko‘ra, 2026-yildan chakana savdo [o‘zini o‘zi band qilganlar ro‘yxatidan chiqarilgan](${SP}). YTT kerakligini soliq xizmatidan so‘rang: 1198.`,`**Soliq.** Yillik aylanma 1 mlrd so‘mgacha bo‘lsa, [stavka 1%](${SP}). Ijtimoiy soliq va chek tartibini ham so‘rang.`,'**Hujjat.** Sertifikat, markirovka va quyma atir qoidalarini oldindan aniqlang. Bunga aniq rasmiy javob topilmadi.','**Soxta mahsulot sotmang.** Brend logotipi qo‘yilgan nusxa qonunni buzadi va sahifani bloklatadi.','**Halol yozing.** Soxta fikr joylamang, yozishmani faqat ruxsat bilan ko‘rsating.','**Musiqa.** Tijorat uchun ruxsat berilgan musiqadan foydalaning.']],
+['30 kun','30 kunlik mashq','Kuniga 1–2 soat ajrating. Belgilar shu qurilmada saqlanadi.',
+ ['wk',['1-hafta: tayyorgarlik','1-kun: 10 ta hid va yetkazib beruvchi','2-kun: tannarx, narx, foyda','3-kun: ro‘yxatdan o‘tish tartibi','4-kun: nom, logotip, Instagram, bio','5-kun: Telegram kanal, 10 ta post','6-kun: bitta hidni 6 ta kadrda olish','7-kun: birinchi 20 soniyalik video'],['2-hafta: sahifani to‘ldirish','8–9-kun: 5 ta video olish','10–11-kun: montaj va subtitr','12-kun: 4 ta karusel','13-kun: 9 ta post va Highlights','14-kun: 30 ta tanishga xabar, sinov buyurtmasi'],['3-hafta: birinchi sotuv','15–19-kun: reja bo‘yicha 5 ta video','20-kun: mijozlardan fikr olish','21-kun: raqamlar va yangi videolar'],['4-hafta: kuchaytirish','22–26-kun: 5 ta video, eng yaxshisiga reklama','27-kun: mahalliy bloger bilan hamkorlik','28-kun: sovg‘a to‘plami taklifi','29–30-kun: 4 ta video, natija va yangi reja']],
+ ['p','**Natija:** 20 ta video, 10 ta buyurtma va kamida 5 ta haqiqiy fikr.']]
+]},
+ru:{brand:'Мастер ароматов',title:'Уроки продажи парфюма',h1:'Онлайн-продажа парфюма: старт с нуля',sub:'За 30 дней откройте страницу, выложите 20 видео и получите первые 10 заказов. Instagram приводит новых людей, Telegram делает их постоянными покупателями.',go:'Начать урок',sc:['Цитрус','Цветы','Дерево'],spray:'Распылить',hint:'Поверните флакон пальцем.',copy:'Скопировать',ok:'Скопировано',no:'Выделите и скопируйте текст',task:'Задание:',done:'выполнено',
+c:['Цена продажи','Товар','Флакон и упаковка','Доставка','Реклама','Налог, %'],co:'Прибыль с одного заказа',cs:'сум',cn:'Цифры для примера. Впишите свои.',foot:'Подготовлено в декабре 2026 года. Цены даны для примера, правила уточняйте в официальных органах до закупки.',
+s:[
+['Товар и цена','Что продавать и сколько останется','Начните с 10–15 ароматов. Большой выбор замораживает деньги и путает покупателя.',
+ ['t',['Товар','Зачем','Стартовый запас'],['Распив, 5 и 10 мл','Недорого, удобно для первой покупки','10 ароматов'],['Полный флакон','Основная прибыль','3–5 видов по 1–2 шт. или под заказ'],['Пробный набор, 5 × 2 мл','Аромат нельзя понюхать онлайн, набор это решает','10 наборов'],['Подарочная упаковка','Повышает средний чек','20 шт.']],
+ ['h','Калькулятор прибыли'],['calc'],['p','Попросите у поставщика чек и номер партии. Сначала купите один флакон и сами проверьте запах и стойкость.'],
+ ['k','Выпишите 10 ароматов. Для каждого посчитайте себестоимость, цену и прибыль.']],
+['Instagram','Открываем страницу в Instagram','За 5 секунд покупатель должен понять три вещи: что вы продаёте, куда доставляете и как заказать.',
+ ['ol','**Создайте новый аккаунт.** Используйте отдельный номер и почту для работы.','**Выберите имя.** Короткое и простое: safo.parfum, hid.uz. Не добавляйте чужие бренды вроде Dior или Chanel.','**Перейдите на профессиональный аккаунт.** Тип «Бизнес» открывает статистику и рекламу.','**Впишите в поле имени поисковое слово:** «Safo | Духи Ташкент».','**Включите двухэтапную защиту.**'],
+ ['q','Пример описания профиля','Духи на каждый день и в подарок\nОт 5 мл, есть пробный набор\nТашкент: 1 день, регионы: 2–4 дня\nЗаказ и цены: ссылка на Telegram ниже'],
+ ['p','**Разделы Highlights:** Цены, Доставка, Отзывы, Что такое распив, Вопросы.'],['h','9 постов до запуска рекламы'],
+ ['ol','Кто мы и как работаем (видео)','Самый популярный аромат (видео)','Как выбрать аромат (карусель)','Что такое распив (видео)','3 женских аромата (карусель)','3 мужских аромата (карусель)','Как мы упаковываем заказ (видео)','Как проверяем оригинал (видео)','Цена, оплата и доставка (карусель)'],
+ ['k','Откройте страницу, напишите описание и утвердите темы 9 постов.']],
+['Telegram','Канал в Telegram и заказы','В Instagram вас находят, в Telegram смотрят цены и заказывают. Нужны открытый канал и отдельный профиль для заказов.',
+ ['q','Закреплённый пост','Здравствуйте! Здесь все ароматы и цены.\nЗаказ: @ваш_профиль\nОплата: карта или наличные\nДоставка: Ташкент 1 день, регионы 2–4 дня\nПоиск: #женские #мужские #пробники #подарок'],
+ ['q','Пост о товаре','Название аромата, 10 мл\nНоты: ваниль, амбра, жасмин\nДля чего: вечер, холодная погода\nСтойкость: около 6 часов на коже (проверили сами)\nЦена: 150 000 сум\nЗаказ: @ваш_профиль'],
+ ['h','Порядок заказа'],['ol','Клиент пишет, вы отвечаете в течение 15 минут.','Уточняете аромат, объём и адрес.','Пишете итоговую сумму с доставкой.','Проверяете оплату в приложении банка. Скриншот можно подделать.','Отправляете видео упаковки и номер отслеживания.','Через 3 дня просите отзыв.'],
+ ['p','Записывайте каждый заказ в таблицу: дата, имя, телефон, аромат, сумма, статус, откуда пришёл. Последний столбец покажет, какое видео продаёт.'],
+ ['k','Опубликуйте 10 товаров по этому образцу и проведите пробный заказ с другом.']],
+['Видео','Как снимать парфюм','Запах через экран не передать. Покажите его: ваниль, цветы, дождь, вечерний город, реакцию человека.',
+ ['ul','**Место:** стол у окна и однотонный фон.','**Свет:** окно сбоку или чуть позади флакона. С другой стороны поставьте белый лист.','**Отражение:** если вас видно в стекле, сдвиньте телефон вбок и наденьте чёрное.','**Чистота:** протрите флакон микрофиброй, отпечатки сразу заметны.','**Настройки:** 9:16, 1080p, 30 кадров/с. Для распыления 60 или 120 кадров/с.','**Распыление:** свет сзади, фон тёмный. Не распыляйте у огня, духи горючие.'],
+ ['h','6 кадров для каждого аромата'],['ol','Весь флакон, камера медленно приближается','Открывается крышка, со звуком','Распыление в замедлении','Нанесение на запястье','Ноты рядом с флаконом: ваниль, лимон, цветок','Флакон в руке или в упаковке'],
+ ['p','Снимайте каждый кадр по 5 секунд, дважды. Пять ароматов за день дадут материал на неделю.'],['h','6 готовых сценариев'],
+ ['ph',['«Ваши духи исчезают за час?»','Растирать запястья — ошибка. Наносите на увлажнённую кожу.','Сохраните'],['«3 лёгких аромата для офиса»','По 5 секунд: флакон, ноты, кому подойдёт.','Какой ваш?'],['«Этот заказ сегодня едет в Самарканд»','Розлив, этикетка, коробка, лента. Живой звук.','Заказ в Telegram'],['«Как мы проверяем номер партии»','Коробка, номер на дне флакона, сравнение.','Спросите до покупки'],['«Брат впервые слышит этот аромат»','Вдох, выражение лица, честное мнение.','Есть пробный набор'],['«Не можете выбрать духи маме?»','Возраст, сезон, любимый цветок.','Напишите, подберём']],
+ ['h','Пример: видео на 20 секунд'],['t',['Секунды','Кадр','Голос'],['0–3','Три флакона, рука берёт один','«3 лёгких аромата для офиса»'],['3–8','Флакон 1, рядом лимон','«Первый: чистый, цитрусовый»'],['8–13','Флакон 2, рядом белый цветок','«Второй: мягкий, цветочный»'],['13–17','Флакон 3, рядом дерево','«Третий: строгий, древесный»'],['17–20','Все три вместе','«Какой ваш? Напишите»']],
+ ['p','При монтаже меняйте кадр каждые 2–3 секунды, добавьте субтитры, сохраните звук крышки и распыления. Не ставьте логотип в первый кадр.'],['k','Снимите один аромат в 6 кадрах и соберите видео на 20 секунд.']],
+['Контент','Контент-план на неделю','Достаточно 5 видео в неделю и 3–5 сторис в день. Из 5 видео 3 полезных, 1 о доверии и 1 продающее.',
+ ['t',['День','Instagram','Сторис','Telegram'],['Понедельник','Совет: как наносить духи','Опрос','Аромат недели'],['Вторник','Подборка: 3 аромата','Вопросы и ответы','Цены на 3 аромата'],['Среда','Упаковка заказа','Заказы дня','Отзыв клиента'],['Четверг','Карусель: ароматы сезона','Ссылка на карусель','Состав аромата'],['Пятница','Реакция или отзыв','Отзыв с разрешения','Предложение на выходные'],['Суббота','Продажа: новый аромат','Сколько осталось','Пост с заказом'],['Воскресенье','Съёмка новых видео','За кадром','Отдых']],
+ ['ul','**Текст поста:** в первой строке поисковое слово («мужские духи»), затем 1–2 полезные фразы и один призыв.',`**Хештеги:** не больше 5. Instagram [ввёл этот предел в декабре 2025 года](${HT}).`,'**Время:** начните с 19:00–21:00, через 2 недели сверьтесь со статистикой.','**30 минут в день:** отвечайте на сообщения и пишите содержательные комментарии на 10 местных страницах. Не покупайте подписчиков.'],
+ ['k','Заполните план своими ароматами и снимите 5 видео за один день.']],
+['Клиент','Переписка с клиентом','Не скрывайте цену. Сохраните эти фразы в Telegram как быстрые ответы.',
+ ['t',['Клиент','Ваш ответ'],['«Сколько стоит?»','«5 мл 80 000, 10 мл 150 000 сум. Себе или в подарок?»'],['«Какой взять?»','«Сладкий или лёгкий? На день или на вечер? Скажите, и я подберу 2 варианта.»'],['«Дорого»','«Можно начать с 5 мл за 80 000 сум. Понравится — возьмёте больше.»'],['«Это оригинал?»','«Да, вот видео коробки и номера партии.» Если аромат похожий: «Это другой бренд, запах похож.»'],['«А если не понравится?»','«Возьмите сначала пробный набор. Условия возврата тоже пришлю.»'],['«Я подумаю»','«Конечно. Можно написать вам завтра?» Напомните один раз, не больше.']],
+ ['p','Клиенту с чувствительной кожей или аллергией посоветуйте сначала проверить каплю на запястье.'],['k','Пусть друг задаст 6 вопросов как клиент, а вы ответьте за 2 минуты.']],
+['Реклама','Реклама и цифры','Включайте рекламу после 9 постов и хотя бы одного оплаченного заказа. Она усиливает хорошее видео, но не спасает плохое.',
+ ['ol','Выберите видео, которое чаще всего сохраняют или пересылают.','Цель: «Сообщения», а не «Просмотры».','Регион: только город, куда вы доставляете. Возраст: от 18 лет.','Тестируйте небольшую сумму 4–5 дней и не меняйте настройки.','Разделите расходы на число заказов. Если вышло больше прибыли с заказа, остановите рекламу.'],
+ ['p',`Маркетинговые обзоры называют главными сигналами [время просмотра и пересылку в сообщениях](${SI}). Проверяйте каждое воскресенье:`],
+ ['t',['Если низко','Что менять'],['Первые 3 секунды','Начало и первый кадр'],['Время просмотра','Сократите видео'],['Сохранения и пересылки','Больше советов и подборок'],['Переходы в профиль','Призыв в конце'],['Переходы в Telegram','Описание и ссылка'],['Заказы','Скорость ответа, цена, доверие']],
+ ['k','На 30-й день переснимите 3 лучших видео с новым началом.']],
+['Закон','Закон и доверие','Этот раздел об Узбекистане. Если продаёте в другой стране, проверьте её правила. Это не юридическая консультация.',
+ ['ul',`**Регистрация.** По данным Spot, с 2026 года розничную торговлю [исключили из перечня для самозанятых](${SP}). Спросите в налоговой, нужен ли вам статус ИП: 1198.`,`**Налог.** При годовом обороте до 1 млрд сумов [ставка 1%](${SP}). Уточните также социальный налог и выдачу чеков.`,'**Документы.** Заранее узнайте правила сертификации, маркировки и распива. Точного официального ответа найти не удалось.','**Не продавайте подделки.** Копия с чужим логотипом нарушает закон, а страницу могут заблокировать.','**Пишите честно.** Не публикуйте выдуманные отзывы, переписку показывайте только с разрешения.','**Музыка.** Берите музыку, разрешённую для бизнеса.']],
+['30 дней','Практика на 30 дней','Выделяйте 1–2 часа в день. Отметки сохраняются на этом устройстве.',
+ ['wk',['Неделя 1: подготовка','День 1: 10 ароматов и поставщик','День 2: себестоимость, цена, прибыль','День 3: порядок регистрации','День 4: имя, логотип, Instagram, описание','День 5: канал в Telegram, 10 постов','День 6: один аромат в 6 кадрах','День 7: первое видео на 20 секунд'],['Неделя 2: наполнение','Дни 8–9: снять 5 видео','Дни 10–11: монтаж и субтитры','День 12: 4 карусели','День 13: 9 постов и Highlights','День 14: написать 30 знакомым, пробный заказ'],['Неделя 3: первые продажи','Дни 15–19: 5 видео по плану','День 20: собрать отзывы','День 21: цифры и новые съёмки'],['Неделя 4: усиление','Дни 22–26: 5 видео, реклама лучшего','День 27: сотрудничество с местным блогером','День 28: предложение подарочного набора','Дни 29–30: 4 видео, итоги и новый план']],
+ ['p','**Итог:** 20 видео, 10 заказов и не меньше 5 настоящих отзывов.']]
+]},
+tr:{brand:'Koku Ustası',title:'Parfüm satış dersi',h1:'Online parfüm satışı: sıfırdan başlangıç',sub:'30 günde sayfanı aç, 20 video paylaş ve ilk 10 siparişini al. Instagram yeni insanları getirir, Telegram onları sürekli müşteriye dönüştürür.',go:'Derse başla',sc:['Narenciye','Çiçek','Odunsu'],spray:'Püskürt',hint:'Şişeyi parmağınla döndür.',copy:'Kopyala',ok:'Kopyalandı',no:'Metni seçip kopyala',task:'Görev:',done:'tamamlandı',
+c:['Satış fiyatı','Ürün','Şişe ve paket','Kargo','Reklam','Vergi, %'],co:'Sipariş başına kâr',cs:'som',cn:'Rakamlar örnektir. Kendi rakamlarını yaz.',foot:'Aralık 2026’da hazırlandı. Fiyatlar örnektir, ürün almadan önce kuralları resmî kurumdan doğrula.',
+s:[
+['Ürün ve fiyat','Ne satmalı, ne kadar kâr kalır','10–15 kokuyla başla. Fazla çeşit parayı bağlar ve müşteriyi kararsız bırakır.',
+ ['t',['Ürün','Neden','Başlangıç stoku'],['Dekant, 5 ve 10 ml','Uygun fiyatlı, ilk alışveriş için ideal','10 koku'],['Tam şişe','Asıl kâr','3–5 çeşit, 1–2 adet veya siparişe göre'],['Deneme seti, 5 × 2 ml','Koku internetten alınmaz, set bunu çözer','10 set'],['Hediye paketi','Ortalama sepeti büyütür','20 adet']],
+ ['h','Kâr hesaplayıcı'],['calc'],['p','Tedarikçiden fatura ve parti numarası iste. Önce tek şişe al, kokusunu ve kalıcılığını kendin dene.'],
+ ['k','10 koku yaz. Her biri için maliyeti, satış fiyatını ve kârı hesapla.']],
+['Instagram','Instagram sayfasını açmak','Müşteri 5 saniyede üç şeyi anlamalı: ne satıyorsun, nereye gönderiyorsun, nasıl sipariş verilir.',
+ ['ol','**Yeni hesap aç.** İş için ayrı telefon numarası ve e-posta kullan.','**İsim seç.** Kısa ve kolay olsun: safo.parfum, hid.uz gibi. Dior, Chanel gibi marka adları ekleme.','**Profesyonel hesaba geç.** “İşletme” türü istatistik ve reklamı açar.','**Ad alanına arama kelimesi yaz:** “Safo | Parfüm Taşkent”.','**İki adımlı doğrulamayı aç.**'],
+ ['q','Örnek biyografi','Günlük ve hediyelik parfümler\n5 ml’den başlar, deneme seti var\nTaşkent: 1 gün, diğer iller: 2–4 gün\nSipariş ve fiyatlar: aşağıdaki Telegram bağlantısı'],
+ ['p','**Öne çıkanlar:** Fiyatlar, Kargo, Yorumlar, Dekant nedir, Sorular.'],['h','Reklamdan önce paylaşılacak 9 gönderi'],
+ ['ol','Biz kimiz, nasıl çalışıyoruz (video)','En çok sorulan koku (video)','Koku seçme rehberi (kaydırmalı)','Dekant nedir (video)','3 kadın parfümü (kaydırmalı)','3 erkek parfümü (kaydırmalı)','Siparişi paketleme (video)','Orijinalliği nasıl kontrol ediyoruz (video)','Fiyat, ödeme ve kargo (kaydırmalı)'],
+ ['k','Sayfayı aç, biyografiyi yaz ve 9 gönderinin konusunu belirle.']],
+['Telegram','Telegram kanalı ve sipariş','Instagram’da seni bulurlar, Telegram’da fiyatı görüp sipariş verirler. Herkese açık bir kanal ve sipariş için ayrı bir profil gerekir.',
+ ['q','Sabitlenecek gönderi','Merhaba! Tüm parfümler ve fiyatlar burada.\nSipariş: @profil_adın\nÖdeme: kart veya nakit\nKargo: Taşkent 1 gün, diğer iller 2–4 gün\nArama: #kadın #erkek #deneme #hediye'],
+ ['q','Ürün gönderisi','Koku adı, 10 ml\nNotalar: vanilya, amber, yasemin\nNe için: akşam daveti, soğuk hava\nKalıcılık: tende yaklaşık 6 saat (kendimiz denedik)\nFiyat: 150 000 som\nSipariş: @profil_adın'],
+ ['h','Sipariş akışı'],['ol','Müşteri yazar, 15 dakika içinde cevap verirsin.','Koku, hacim ve adresi netleştirirsin.','Kargo dahil toplamı yazarsın.','Ödemeyi banka uygulamasında kontrol edersin. Ekran görüntüsü sahte olabilir.','Paket videosunu ve takip numarasını gönderirsin.','3 gün sonra yorumunu istersin.'],
+ ['p','Her siparişi tabloya yaz: tarih, ad, telefon, koku, tutar, durum, nereden geldi. Son sütun hangi videonun sattığını gösterir.'],
+ ['k','10 ürünü bu biçimde paylaş ve bir arkadaşınla deneme siparişi yap.']],
+['Video','Parfüm videosu çekmek','Koku ekrandan geçmez. Onu göster: vanilya, çiçek, yağmur, gece şehri, insanın yüzündeki tepki.',
+ ['ul','**Yer:** pencere yanında masa ve tek renk fon.','**Işık:** pencere şişenin yanında ya da biraz arkasında. Karşı tarafa beyaz kâğıt koy.','**Yansıma:** camda görünüyorsan telefonu yana kaydır ve siyah giy.','**Temizlik:** şişeyi mikrofiberle sil, parmak izi hemen belli olur.','**Ayar:** 9:16, 1080p, 30 kare/sn. Püskürtme için 60 veya 120 kare/sn.','**Püskürtme:** ışık arkadan, fon koyu. Ateş yanında püskürtme, parfüm yanıcıdır.'],
+ ['h','Her koku için 6 çekim'],['ol','Şişenin tamamı, kamera yavaşça yaklaşır','Kapağın açılışı, sesiyle','Ağır çekimde püskürtme','Bileğe sıkma','Şişenin yanında notalar: vanilya, limon, çiçek','Elde tutma veya pakete koyma'],
+ ['p','Her çekimi 5 saniye, 2 kez yap. Bir günde 5 koku çekersen bir haftalık malzemen olur.'],['h','6 hazır senaryo'],
+ ['ph',['“Parfümün bir saatte uçuyor mu?”','Bilekleri ovuşturmak yanlış. Nemli tene sık.','Kaydet'],['“Ofis için 3 hafif koku”','Her kokuya 5 saniye: şişe, notalar, kime uygun.','Hangisi senin?'],['“Bugün Semerkant’a giden sipariş”','Dolum, etiket, kutu, kurdele. Doğal ses.','Sipariş: Telegram'],['“Parti numarasını nasıl kontrol ediyoruz”','Kutu, şişe altındaki numara, karşılaştırma.','Almadan önce sor'],['“Abim bu kokuyu ilk kez deniyor”','Koklama, yüz ifadesi, gerçek yorum.','Deneme seti var'],['“Annene parfüm seçemiyor musun?”','Yaş, mevsim, sevdiği çiçek.','Yaz, biz seçelim']],
+ ['h','Örnek: 20 saniyelik video'],['t',['Saniye','Görüntü','Ses'],['0–3','Üç şişe, el birini alır','“Ofis için 3 hafif koku”'],['3–8','1. şişe, yanında limon','“Birincisi: temiz, narenciyeli”'],['8–13','2. şişe, yanında beyaz çiçek','“İkincisi: yumuşak, çiçeksi”'],['13–17','3. şişe, yanında odun','“Üçüncüsü: ciddi, odunsu”'],['17–20','Üçü birlikte','“Hangisi senin? Yaz”']],
+ ['p','Kurguda 2–3 saniyede bir kare değiştir, altyazı ekle, kapak ve püskürtme sesini koru. İlk kareye logo koyma.'],['k','Bir kokuyu 6 çekimde kaydet ve 20 saniyelik video hazırla.']],
+['İçerik','Haftalık içerik planı','Haftada 5 video ve günde 3–5 hikâye yeter. 5 videonun 3’ü faydalı, 1’i güven, 1’i satış üzerine olsun.',
+ ['t',['Gün','Instagram','Hikâye','Telegram'],['Pazartesi','İpucu: parfüm nasıl sıkılır','Anket','Haftanın kokusu'],['Salı','Seçki: 3 koku','Soru-cevap','3 kokunun fiyatı'],['Çarşamba','Paketleme','Günün siparişleri','Müşteri yorumu'],['Perşembe','Kaydırmalı: mevsim kokuları','Gönderi bağlantısı','Kokunun notaları'],['Cuma','Tepki veya yorum','İzinli yorum','Hafta sonu teklifi'],['Cumartesi','Satış: yeni koku','Kalan adet','Sipariş gönderisi'],['Pazar','Yeni videoların çekimi','Kamera arkası','Dinlenme']],
+ ['ul','**Gönderi metni:** ilk satırda arama kelimesi (“erkek parfümü”), sonra 1–2 faydalı cümle ve tek çağrı.',`**Etiket:** en fazla 5. Instagram bu sınırı [Aralık 2025’te getirdi](${HT}).`,'**Saat:** 19:00–21:00 ile başla, 2 hafta sonra istatistiğe göre değiştir.','**Günde 30 dakika:** mesajlara cevap ver, 10 yerel sayfaya anlamlı yorum yaz. Takipçi satın alma.'],
+ ['k','Planı kendi kokularınla doldur ve 5 videoyu bir günde çek.']],
+['Müşteri','Müşteriyle yazışma','Fiyatı gizleme. Bu cümleleri Telegram’da hızlı yanıt olarak kaydet.',
+ ['t',['Müşteri','Cevabın'],['“Fiyatı ne kadar?”','“5 ml 80 000, 10 ml 150 000 som. Kendinize mi, hediye mi?”'],['“Hangisini alayım?”','“Tatlı mı, hafif mi? Gündüz mü, akşam mı? Söyleyin, 2 tane seçeyim.”'],['“Pahalıymış”','“5 ml ile başlayabilirsiniz, 80 000 som. Beğenirseniz büyüğünü alırsınız.”'],['“Orijinal mi?”','“Evet, kutunun ve parti numarasının videosu burada.” Benzer kokuysa: “Bu başka bir marka, kokusu benziyor.”'],['“Ya beğenmezsem?”','“Önce deneme setini alın. İade koşullarını da göndereyim.”'],['“Düşüneyim”','“Tabii. Yarın yazabilir miyim?” Bir kez hatırlat, fazla değil.']],
+ ['p','Cildi hassas ya da alerjisi olan müşteriye önce bilekte az miktar denemesini söyle.'],['k','Arkadaşın müşteri olup 6 soruyu sorsun, sen 2 dakikada cevapla.']],
+['Reklam','Reklam ve rakamlar','Reklamı 9 gönderiden ve en az bir ödenmiş siparişten sonra aç. İyi videoyu güçlendirir, kötüsünü kurtarmaz.',
+ ['ol','En çok kaydedilen veya paylaşılan videoyu seç.','Hedef: “Mesajlar”, “Görüntüleme” değil.','Bölge: yalnızca gönderim yapabildiğin şehir. Yaş: 18 üstü.','Küçük bütçeyle 4–5 gün dene, ayarları değiştirme.','Reklam harcamasını sipariş sayısına böl. Sonuç sipariş kârından büyükse durdur.'],
+ ['p',`Pazarlama analizleri en önemli sinyaller olarak [izlenme süresi ve mesajla paylaşımı](${SI}) gösterir. Her pazar kontrol et:`],
+ ['t',['Düşükse','Neyi değiştirirsin'],['İlk 3 saniye','Giriş cümlesi ve ilk kare'],['İzlenme süresi','Videoyu kısalt'],['Kaydetme ve paylaşma','Daha çok ipucu ve seçki'],['Profil ziyareti','Sondaki çağrı'],['Telegram’a geçiş','Biyografi ve bağlantı'],['Sipariş','Cevap hızı, fiyat, güven']],
+ ['k','30. gün en iyi 3 videoyu yeni bir girişle tekrar çek.']],
+['Yasa','Yasa ve güven','Bu bölüm Özbekistan içindir. Türkiye’de veya başka ülkede satıyorsan oranın kurallarını kontrol et. Bu hukuki danışmanlık değildir.',
+ ['ul',`**Kayıt.** Spot’a göre 2026’dan itibaren perakende satış [kendi hesabına çalışanlar listesinden çıkarıldı](${SP}). Şahıs işletmesi (YTT) gerekip gerekmediğini vergi dairesine sor: 1198.`,`**Vergi.** Yıllık ciro 1 milyar soma kadarsa [oran %1](${SP}). Sosyal vergi ve fiş düzenini de sor.`,'**Belge.** Sertifika, işaretleme ve dekant kurallarını önceden öğren. Bunun için kesin resmî cevap bulunamadı.','**Sahte ürün satma.** Marka logolu kopya yasayı çiğner ve sayfan kapatılabilir.','**Dürüst yaz.** Sahte yorum paylaşma, yazışmayı yalnızca izinle göster.','**Müzik.** Ticari kullanıma izinli müzik kullan.']],
+['30 gün','30 günlük uygulama','Günde 1–2 saat ayır. İşaretler bu cihazda saklanır.',
+ ['wk',['1. hafta: hazırlık','1. gün: 10 koku ve tedarikçi','2. gün: maliyet, fiyat, kâr','3. gün: kayıt işlemleri','4. gün: isim, logo, Instagram, biyografi','5. gün: Telegram kanalı, 10 gönderi','6. gün: bir kokuyu 6 çekimde kaydetme','7. gün: ilk 20 saniyelik video'],['2. hafta: sayfayı doldurma','8–9. gün: 5 video çekimi','10–11. gün: kurgu ve altyazı','12. gün: 4 kaydırmalı gönderi','13. gün: 9 gönderi ve öne çıkanlar','14. gün: 30 tanıdığa mesaj, deneme siparişi'],['3. hafta: ilk satış','15–19. gün: plana göre 5 video','20. gün: müşteri yorumları','21. gün: rakamlar ve yeni çekimler'],['4. hafta: büyütme','22–26. gün: 5 video, en iyisine reklam','27. gün: yerel içerik üreticisiyle iş birliği','28. gün: hediye seti teklifi','29–30. gün: 4 video, sonuç ve yeni plan']],
+ ['p','**Sonuç:** 20 video, 10 sipariş ve en az 5 gerçek yorum.']]
+]}};
+const $=i=>document.getElementById(i),get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const m=s=>s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[(.+?)\]\((.+?)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>');
+const li=a=>a.map(x=>`<li>${m(x)}</li>`).join(''),def=[150000,70000,10000,0,20000,1],cols=['#f9d25c','#f6b9c5','#e2a87e'];
+let L,box;
+const B={
+p:([a])=>`<p>${m(a)}</p>`,h:([a])=>`<h3>${a}</h3>`,ol:a=>`<ol>${li(a)}</ol>`,ul:a=>`<ul>${li(a)}</ul>`,
+t:([h,...r])=>`<table><thead><tr>${h.map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${r.map(x=>`<tr>${x.map((c,i)=>`<td data-l="${h[i]}">${m(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`,
+q:([h,x])=>`<div class="q"><b>${h}</b><pre>${x}</pre><button data-copy>${L.copy}</button></div>`,
+k:([x])=>`<p class="task"><b>${L.task}</b> ${x}</p>`,
+ph:a=>`<div class="ph">${a.map((x,i)=>`<article><div style="background:${cols[i%3]}"><h4>${x[0]}</h4><p>${x[1]}</p><p>${x[2]}</p></div></article>`).join('')}</div>`,
+calc:()=>{let v;try{v=JSON.parse(get('hid-calc'))}catch(e){}v=Array.isArray(v)&&v.length===6?v:def;return `<div id="calc">${L.c.map((x,i)=>`<label for="c${i}">${x}<input id="c${i}" type="number" inputmode="decimal" min="0" value="${+v[i]||0}"></label>`).join('')}</div><p id="out" aria-live="polite"></p><p>${L.cn}</p>`},
+wk:a=>`<div id="bar"><i></i></div><p id="cnt"></p><div class="wk">${a.map(([h,...r])=>`<div><h3>${h}</h3><ul>${r.map(x=>{const k='hid-d'+(++box);return `<li><label for="${k}"><input type="checkbox" id="${k}"${get(k)==='1'?' checked':''}><span>${x}</span></label></li>`}).join('')}</ul></div>`).join('')}</div>`};
+const calc=()=>{const v=L.c.map((_,i)=>+$('c'+i).value||0),r=Math.round(v[0]-v[1]-v[2]-v[3]-v[4]-v[0]*v[5]/100);$('out').textContent=`${L.co}: ${String(r).replace(/\B(?=(\d{3})+$)/g,' ').replace('-','−')} ${L.cs}`;return v};
+const count=()=>{const a=[...document.querySelectorAll('.wk input')],n=a.filter(x=>x.checked).length;$('bar').firstChild.style.width=n/a.length*100+'%';$('cnt').textContent=`${n} / ${a.length} ${L.done}`};
+const show=l=>{
+ L=T[l];box=0;set('hid-lang',l);document.documentElement.lang=l;document.title=L.title;
+ for(const [i,k] of [['brand','brand'],['h1','h1'],['sub','sub'],['go','go'],['hint','hint'],['foot','foot']])$(i).textContent=L[k];
+ $('name').textContent=$('face').alt={uz:'Muzaffar',ru:'Музаффар',tr:'Muzaffar'}[l];$('role').textContent={uz:'Sayt asoschisi',ru:'Основатель сайта',tr:'Site kurucusu'}[l];
+ document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ const cur=document.body.dataset.s||'1';
+ $('scent').innerHTML=L.sc.map((x,i)=>`<button data-s="${i}" aria-pressed="${cur==i}">${x}</button>`).join('')+`<button id="spray">${L.spray}</button>`;
+ $('nav').innerHTML=L.s.map((x,i)=>`<a href="#s${i+1}">${x[0]}</a>`).join('');
+ $('main').innerHTML=L.s.map(([n,h,p,...b],i)=>`<section class="band" id="s${i+1}"><div class="in"><h2>${h}</h2><p>${p}</p><div class="fig" data-i="${i}" aria-hidden="true"></div>${b.map(([k,...a])=>B[k](a)).join('')}</div></section>`).join('');
+ calc();count();
+};
+$('lang').onclick=e=>{const l=e.target.dataset.l;if(l)show(l)};
+$('scent').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.id==='spray')return dispatchEvent(new Event('spray'));
+ document.body.dataset.s=b.dataset.s;document.querySelectorAll('#scent [data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ const r=document.documentElement.style;r.setProperty('--hero',['#f9d25c','#f6b9c5','#e2a87e'][b.dataset.s]);r.setProperty('--juice',['#f2a100','#e8506f','#8c3b12'][b.dataset.s]);
+ dispatchEvent(new Event('scent'))};
+$('main').addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;const say=t=>{b.textContent=t;setTimeout(()=>b.textContent=L.copy,1800)};
+ try{navigator.clipboard.writeText(b.previousElementSibling.textContent).then(()=>say(L.ok),()=>say(L.no))}catch(x){say(L.no)}});
+$('main').addEventListener('input',e=>{if(e.target.type==='checkbox'){set(e.target.id,e.target.checked?'1':'0');count()}else set('hid-calc',JSON.stringify(calc()))});
+const byHash=()=>{const h=location.hash.slice(1);if(T[h])show(h)};addEventListener('hashchange',byHash);
+const h0=location.hash.slice(1),nl=(navigator.language||'').slice(0,2);
+document.body.dataset.s='1';show(T[h0]?h0:T[get('hid-lang')]?get('hid-lang'):T[nl]?nl:'uz');
+}
+</script>
+<script src="three.min.js"></script>
+<script>
+if(window.THREE)try{
+const st=document.getElementById('stage'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=new THREE.WebGLRenderer({antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio||1,2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.15;
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(30,1,.1,60);C.position.set(0,.5,11.5);C.lookAt(0,.15,0);
+// Studio light panels, baked into an environment map for the glass
+const E=new THREE.Scene();E.background=new THREE.Color(0xb9a3a8);
+const panel=(c,k,w,h,x,y,z)=>{const p=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(c).multiplyScalar(k),side:THREE.DoubleSide}));p.position.set(x,y,z);p.lookAt(0,0,0);E.add(p)};
+panel(0xffffff,6,3,9,-7,2,3);panel(0xffffff,4,2,8,7,1,1);panel(0xffffff,5,8,4,0,8,0);panel(0x3a0d22,1,12,4,0,-7,0);panel(0x3a0d22,1,1.4,9,3.5,0,8);
+const PM=new THREE.PMREMGenerator(R);S.environment=PM.fromScene(E,.03).texture;
+S.add(new THREE.AmbientLight(0xffffff,.25));const sun=new THREE.DirectionalLight(0xffffff,1);sun.position.set(-4,6,5);S.add(sun);
+const cv=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t};
+const slab=(w,h,r,d,b)=>{const s=new THREE.Shape(),x=-w/2,y=-h/2;s.moveTo(x+r,y);s.lineTo(x+w-r,y);s.quadraticCurveTo(x+w,y,x+w,y+r);s.lineTo(x+w,y+h-r);s.quadraticCurveTo(x+w,y+h,x+w-r,y+h);s.lineTo(x+r,y+h);s.quadraticCurveTo(x,y+h,x,y+h-r);s.lineTo(x,y+r);s.quadraticCurveTo(x,y,x+r,y);const g=new THREE.ExtrudeGeometry(s,{depth:d,bevelEnabled:true,bevelSize:b,bevelThickness:b,bevelSegments:6,curveSegments:14});g.center();return g};
+const add=(p,g,mt,y,o)=>{const q=new THREE.Mesh(g,mt);q.position.y=y||0;q.renderOrder=o||0;p.add(q);return q};
+const G=new THREE.Group();S.add(G);G.position.y=-.45;
+const glassG=slab(2.2,2.5,.34,.75,.14),glass=(side,op)=>new THREE.MeshPhysicalMaterial({color:0xffffff,roughness:.04,metalness:0,clearcoat:1,transparent:true,opacity:op,side,depthWrite:false,envMapIntensity:1.5});
+add(G,glassG,glass(THREE.BackSide,.3),0,1);
+const juice=new THREE.MeshPhysicalMaterial({color:0xe8506f,roughness:.12,transparent:true,opacity:.9,envMapIntensity:.8});
+add(G,slab(1.9,1.75,.24,.5,.1),juice,-.25,2);
+add(G,glassG,glass(THREE.FrontSide,.12),0,4);
+const gold=new THREE.MeshStandardMaterial({color:0xe0a94a,metalness:1,roughness:.22}),dark=new THREE.MeshPhysicalMaterial({color:0x3a0d22,roughness:.2,clearcoat:1});
+add(G,new THREE.CylinderGeometry(.4,.44,.2,48),gold,1.49);add(G,new THREE.CylinderGeometry(.3,.3,.16,48),gold,1.66);
+add(G,new THREE.CylinderGeometry(.21,.21,.34,40),gold,1.88);const noz=add(G,new THREE.SphereGeometry(.035,12,12),dark,1.93);noz.position.z=.21;
+const cap=new THREE.Group();G.add(cap);add(cap,new THREE.CylinderGeometry(.47,.47,.92,64),dark,2.2);add(cap,new THREE.CylinderGeometry(.475,.475,.06,64),gold,1.79);
+const label=add(G,new THREE.PlaneGeometry(1.15,1),new THREE.MeshBasicMaterial({transparent:true,toneMapped:false}),-.25,5);label.position.z=.53;
+const paint=()=>{const n=document.querySelector('#scent [aria-pressed=true]');const old=label.material.map;label.material.map=cv(460,400,(x,w,h)=>{x.fillStyle='#fff';x.fillRect(0,0,w,h);x.strokeStyle='#3a0d22';x.lineWidth=5;x.strokeRect(18,18,w-36,h-36);x.fillStyle='#3a0d22';x.textAlign='center';let t=n?n.textContent:'',s=70;do x.font=`700 ${s}px Unbounded,sans-serif`;while(x.measureText(t).width>w-80&&--s>20);x.fillText(t,w/2,215);x.font='400 34px Onest,sans-serif';x.fillText('10 ml',w/2,290)});label.material.needsUpdate=true;if(old)old.dispose()};
+// Ingredients that float around the bottle, one set per scent
+const slice=cv(256,256,x=>{x.fillStyle='#f39a00';x.fillRect(0,0,256,256);x.beginPath();x.arc(128,128,112,0,7);x.fillStyle='#fff1c9';x.fill();for(let i=0;i<10;i++){x.beginPath();x.moveTo(128,128);x.arc(128,128,100,i*.6283+.05,i*.6283+.58);x.closePath();x.fillStyle='#ffb32c';x.fill()}});
+const rings=cv(256,256,x=>{x.fillStyle='#e0a368';x.fillRect(0,0,256,256);x.strokeStyle='#a8622c';for(let i=1;i<10;i++){x.lineWidth=2+i%3*2;x.beginPath();x.ellipse(128+i%3,126,i*12.5,i*12,0,0,7);x.stroke()}});
+const disc=(t,edge,r,h)=>()=>new THREE.Mesh(new THREE.CylinderGeometry(r,r,h,48),[edge,1,1].map(e=>e===1?new THREE.MeshStandardMaterial({map:t,roughness:.45}):new THREE.MeshStandardMaterial({color:edge,roughness:.6})));
+const flower=()=>{const f=new THREE.Group(),pm=new THREE.MeshStandardMaterial({color:0xfff3f4,roughness:.55}),pg=new THREE.SphereGeometry(.26,20,14);for(let i=0;i<5;i++){const p=new THREE.Mesh(pg,pm),a=i*1.2566;p.scale.set(1,.24,.68);p.position.set(Math.cos(a)*.27,.03,Math.sin(a)*.27);p.rotation.y=-a;p.rotation.z=.3;f.add(p)}f.add(new THREE.Mesh(new THREE.SphereGeometry(.11,16,12),new THREE.MeshStandardMaterial({color:0xf2b01e,roughness:.7})));return f};
+const spots=[[-2.05,1.5,-.6,1],[2.05,.9,-.4,1.15],[-2.1,-.7,.5,1.2],[1.95,-1.05,.7,.95],[1.3,2.25,-1.4,.8],[-1.2,2.5,-1.8,.7]];
+const sets=[disc(slice,0xf39a00,.45,.13),flower,disc(rings,0x7a4420,.4,.24)].map(mk=>{const g=new THREE.Group();spots.forEach((p,i)=>{const o=mk();o.position.set(p[0],p[1],p[2]);o.rotation.set(1.1+i*.35,i,i*.5);o.scale.setScalar(p[3]);o.userData={y:p[1],i};g.add(o)});S.add(g);return g});
+const sh=new THREE.Mesh(new THREE.PlaneGeometry(5,2.6),new THREE.MeshBasicMaterial({transparent:true,depthWrite:false,map:cv(128,128,x=>{const g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(58,13,34,.5)');g.addColorStop(1,'rgba(58,13,34,0)');x.fillStyle=g;x.fillRect(0,0,128,128)})}));sh.rotation.x=-Math.PI/2;sh.position.y=-1.98;S.add(sh);
+const N=420,pos=new Float32Array(N*3).fill(99),vel=new Float32Array(N*3),pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+const mist=new THREE.Points(pg,new THREE.PointsMaterial({size:.2,transparent:true,opacity:0,depthWrite:false,color:0xffffff,map:cv(32,32,x=>{const g=x.createRadialGradient(16,16,0,16,16,16);g.addColorStop(0,'#fff');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,32,32)})}));mist.frustumCulled=false;mist.renderOrder=9;S.add(mist);
+let ry=-.45,want=-.45,drag=null,puff=9,lift=0,k=1,on=true,last=0,raf=0;const aim=new THREE.Color(0xe8506f),v3=new THREE.Vector3(),q3=new THREE.Vector3();
+const fire=()=>{G.updateMatrixWorld();v3.set(0,1.93,.25).applyMatrix4(G.matrixWorld);q3.set(0,.12,1).applyQuaternion(G.quaternion);for(let i=0;i<N;i++){const s=1.6+Math.random()*3,j=i*3;pos[j]=v3.x;pos[j+1]=v3.y;pos[j+2]=v3.z;vel[j]=q3.x*s+(Math.random()-.5)*1.5;vel[j+1]=q3.y*s+(Math.random()-.5)*1.3;vel[j+2]=q3.z*s+(Math.random()-.5)*1.5}};
+const frame=t=>{raf=0;const dt=Math.min((t-last)/1000||0,.05);last=t;const sec=t/1000;
+ if(!drag&&!still)want+=dt*.22;ry+=(want-ry)*(still?1:.09);G.rotation.y=ry;G.rotation.x=.05;if(!still)G.position.y=-.45+Math.sin(sec*1.1)*.05;
+ puff+=dt;const open=puff<2.2?1:0;lift+=(open-lift)*(still?1:.12);cap.position.set(lift*.75,lift*1.05,0);cap.rotation.z=-lift*.5;
+ if(puff>.45&&puff-dt<=.45)fire();
+ if(puff>.45&&puff<3){const d=Math.exp(-dt*1.9);for(let i=0;i<N*3;i++){vel[i]*=d;if(i%3===1)vel[i]-=dt*.35;pos[i]+=vel[i]*dt}pg.attributes.position.needsUpdate=true;mist.material.opacity=Math.max(0,.85*(1-(puff-.45)/2.3))}else mist.material.opacity=0;
+ juice.color.lerp(aim,still?1:.08);
+ sets.forEach((g,i)=>{const s=g.scale.x+((i===k?1:.001)-g.scale.x)*(still?1:.1);g.scale.setScalar(s);g.visible=s>.02;if(!still)g.children.forEach(o=>{o.rotation.y+=dt*.35;o.rotation.x+=dt*.12;o.position.y=o.userData.y+Math.sin(sec*.9+o.userData.i*1.7)*.13})});
+ R.render(S,C);if(on&&!still)go()};
+const go=()=>{if(!raf)raf=requestAnimationFrame(frame)};
+const size=()=>{const w=st.clientWidth,h=st.clientHeight;if(!w||!h)return;R.setSize(w,h,false);C.aspect=w/h;C.position.z=w/h<.95?11.5*.95/(w/h):11.5;C.updateProjectionMatrix();go()};
+const pick=()=>{k=+document.body.dataset.s||0;aim.set([0xf2a100,0xe8506f,0x8c3b12][k]).convertSRGBToLinear();paint();go()};
+sets.forEach((g,i)=>g.scale.setScalar(i===1?1:.001));
+const done=new Set();S.traverse(o=>[].concat(o.material||[]).forEach(q=>{if(!done.has(q)){done.add(q);q.color.convertSRGBToLinear()}}));
+st.onpointerdown=e=>{drag={x:e.clientX,w:want,far:0};st.setPointerCapture(e.pointerId)};st.onpointermove=e=>{if(drag){drag.far=Math.abs(e.clientX-drag.x);want=drag.w+(e.clientX-drag.x)*.011;go()}};
+st.onpointerup=()=>{if(drag&&drag.far<5&&!still)puff=0;drag=null;go()};st.onpointercancel=()=>drag=null;
+addEventListener('spray',()=>{if(!still)puff=0;go()});addEventListener('scent',pick);
+document.getElementById('lang').addEventListener('click',()=>setTimeout(paint,0));
+const seen=new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on){last=performance.now();go()}});seen.observe(st);
+const rs=new ResizeObserver(size);rs.observe(st);
+st.appendChild(R.domElement);document.getElementById('flat').remove();pick();size();
+if(document.fonts)document.fonts.load('700 40px Unbounded').then(()=>{paint();go()},()=>{});
+}catch(e){console.error(e)}
+</script>
+<script src="scenes.js"></script>
+</body>
+</html>
